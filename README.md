@@ -21,7 +21,7 @@
 
 **怎么用它搞钱**：爆款混剪接单——用这 10 个 skill（viral hooks、SaaS launch、前后对比等）批量产电影级短视频，接品牌产品视频单。
 
-**来源**：[rediumvex/ai-video-generator-claude](https://github.com/rediumvex/ai-video-generator-claude) · ⭐498 · 更新于 2026-11-28
+**来源**：[rediumvex/ai-video-generator-claude](https://github.com/rediumvex/ai-video-generator-claude) · ⭐529 · 更新于 2026-12-10
 
 ### rediumvex/viral-hooks-skill
 
@@ -34,7 +34,7 @@
 
 **怎么用它搞钱**：剪辑单/代运营加"开头诊断"增值服务按条收费。
 
-**来源**：[rediumvex/viral-hooks-skill](https://github.com/rediumvex/viral-hooks-skill) · ⭐152 · 更新于 2026-11-27
+**来源**：[rediumvex/viral-hooks-skill](https://github.com/rediumvex/viral-hooks-skill) · ⭐171 · 更新于 2026-12-10
 
 ### shixinzhang/tiktok-viral-hooks
 
@@ -47,7 +47,7 @@
 
 **怎么用它搞钱**：照模板日更起号接广告，或整理成钩子题材库卖给剪辑/编剧从业者。
 
-**来源**：[shixinzhang/tiktok-viral-hooks](https://github.com/shixinzhang/tiktok-viral-hooks) · ⭐54 · 更新于 2026-11-27
+**来源**：[shixinzhang/tiktok-viral-hooks](https://github.com/shixinzhang/tiktok-viral-hooks) · ⭐68 · 更新于 2026-12-08
 
 ### artemnovitckii/content-skills
 
@@ -60,7 +60,7 @@
 
 **怎么用它搞钱**：把 hook 诊断接到脚本代做流程里，做成"开头体检报告"差异化报价。
 
-**来源**：[artemnovitckii/content-skills](https://github.com/artemnovitckii/content-skills) · ⭐163 · 更新于 2026-11-27
+**来源**：[artemnovitckii/content-skills](https://github.com/artemnovitckii/content-skills) · ⭐218 · 更新于 2026-12-10
 
 ### ehui1226/hookmeter-jev
 
@@ -86,7 +86,20 @@
 
 **怎么用它搞钱**：爆款钩子代挖 + 脚本代写服务，或用它养 AI 网红矩阵号接广告。
 
-**来源**：[xCodeWraith/AI-influencer-boost](https://github.com/xCodeWraith/AI-influencer-boost) · ⭐35 · MIT · 更新于 2026-11-21
+**来源**：[xCodeWraith/AI-influencer-boost](https://github.com/xCodeWraith/AI-influencer-boost) · ⭐36 · MIT · 更新于 2026-11-28
+
+### Liamrjohnston/hook-master-skill
+
+**核心提炼**
+- 解决什么问题：短视频开头 3 秒留不住人，写了钩子却不知道问题出在哪——是拖沓、混乱、与受众无关，还是根本没兴趣，凭感觉改等于盲改。
+- 核心用法（4 步）：1) 一条命令安装：`git clone` 后跑 `install.sh`，9 个 skill 装进 `~/.claude/skills`；2) 在 Claude Code 里敲 `/hook-master`，交上钩子文案、赛道与成片；3) 6 位虚拟观众（刷视频的人、怀疑者、新手、赛道老手、买家、同行）逐条判"划走还是留下"并给理由，the-council 汇总出最重要的 3 处改动（改前改后对照）；4) 按 four-failures-check 定位失败类型（拖延 / 混乱 / 无关 / 无趣），hook-formats 用 6 种格式（预言家 / 实验者 / 老师 / 调查者 / 唱反调者 / 魔术师）重写，niche-tuner 换受众自己的词，lock-in 补写钩子后 1–3 句承接。
+- 什么时候用 / 常见坑：每条短视频开拍前验钩子时用；注意它不编数据、不承诺播放量，钩子兑现不了的直接拒掉、给一个能兑现的真钩子——这是优点也是边界：没有实测支撑的夸张钩子它不给过。
+
+**适用场景**：短视频创作者、脚本代写、想把验钩子系统化的人。
+
+**怎么用它搞钱**：把"开头诊断"做成增值服务按条收费，或批量给矩阵号验钩子提留存接广告。
+
+**来源**：[Liamrjohnston/hook-master-skill](https://github.com/Liamrjohnston/hook-master-skill) · ⭐43 · MIT · 更新于 2026-11-16
 
 ### X 实战帖 · 核心提炼
 
@@ -1344,6 +1357,128 @@
 
 **来源**：[@Hamburgerai](https://x.com/Hamburgerai/status/2126662904246395321) · 2026-11-28 21:02（北京时间，Article 全文经 fxtwitter API 直读核验；边界·X 视频打法长文，钩子为其中一环，另含较多工具 / 平台介绍；浏览器报告所称"竖屏曝光是 16:9 的 5 倍""完播率提高 23%""文字别超过 10 个字""一句话钩子""选题提示词"原文未见，已剔除；5 倍触达为平台均值，已注明）
 
+### @FinanceYF5：平台前 0.1% 爆款视频钩子 30 条公式
+
+**核心提炼**
+- 来源说法：volume 整理了平台排名前 0.1% 的爆款视频钩子，30 条公式按"高于平均播放的倍数"排序（11x 到 7.9x），公式原文在帖内 10 张图片中
+- 最高两档（11x）：POV 代入式 "POV: You [Relatable Situation]"；前后对比式 "[Thing] Before and After [Change]"
+- 9x 档主打"if you"条件句与动作指令：Day [N] of [Chasing a Goal] 9.7x；If You [Situation], [Know This] 9.6x；If You [Situation], You Should Try This 9.6x；[Problem]? Try This [Solution] 9.4x；Watch This Before You [Action] 9.3x；Stop [Action], Start [Action] 9.2x；If You Can [Easy Action], You Can [Harder Action] 9.1x；90% Of [People/Things] Don't [Action] But This One Does 9.1x
+- 8x 档主打揭秘与反常识：This is what [Problem] Actually Looks Like 8.9x；Here's What [Action] Actually Does 8.7x；Here Are [Number] Ways To [Goal] 8.6x；If You Want To [Goal], This Is For You 8.5x；Stop [Action]! Do This Instead 8.5x；3 Mistakes People Make When [Action] 8.4x；What Would Happen If You [Action] For 30 Days? 8.4x；The Truth About [Topic] 8.3x；[Problem]? Here's Why 8.3x；Here's How I [Achieved Result] In [Time] 8.2x；The [Thing] Everyone's Talking About 8.2x；How To [Goal] Without [Obstacle] 8.1x；I Can't Believe I Didn't Know This Before 8.1x；How [Thing] Actually Works 8.1x；You've Been [Action] Wrong This Whole Time 8.0x；Watch This Until The End 8.0x；Don't Make This Mistake When [Action] 7.9x；This Will Change How You [Action] 7.9x；The [Thing] That Will [Result] 7.9x；How I Went From [Situation A] To [Situation B] 7.9x
+- 用法：同一选题套 3 条不同公式各拍一条，看哪个留存高再放大；公式里的 [ ] 填自己赛道的词，不要照抄英文原句直译
+
+**适用场景**：短视频开头没思路、想批量测试钩子句式的创作者。
+
+**怎么用它搞钱**：按 30 条公式批量产开头做矩阵号测留存，或把"钩子公式包"整理卖给剪辑 / 编剧从业者。
+
+**来源**：[@FinanceYF5](https://x.com/FinanceYF5/status/2129823070747816350) · 2026-12-07 14:19（北京时间，正文经 fxtwitter API 直读核验；30 条公式在帖内 10 张图片中，浏览器侧已读；"前 0.1%"与倍数均为原帖所引 volume 的说法，未独立核实；浏览器报告时间与 API 时间戳差 14 小时，以时间戳为准）
+
+### @MrShen_lab：拆解影视飓风和野兽先生，3 秒留人的四个秘密
+
+**核心提炼**
+- 第 1 秒就要讲清"这视频值不值得看"，不要先自我介绍：陌生观众不认识你、没义务听你介绍自己；MrBeast 开头直接扔出具体挑战、目标或结果，观众立刻明白看点在哪
+- 开场 45 秒–1 分钟内回答三个问题（MrBeast 一般 25 秒内答完）：这是什么——折叠屏手机连折 500 次，折痕会不会更明显；接下来会怎样——只给阶段答案、马上留更大的问题：折 1 万次会怎样？低温环境呢？；为什么值得相信——准备了几个月、专门搭了一套测试设备、投入了大量时间和资源
+- 多用画面讲故事、少用语言：先展示产品、直接展示最终效果，让静音用户也能看懂；MrBeast 开场"高速行驶的火车冲向巨坑"，关掉声音、缩小画面也能看懂；原则：能让观众直接看见的事，尽量不要只靠嘴解释
+- 标题 + 封面决定点击：科普频道小行星视频原标题《小行星：地球上最大的威胁》首日播放倒数第二，第 3 天改成《这些才是值得担心的小行星》+ 新封面，表现从接近最差冲到最好，内容一秒没改；标题和封面负责制造期待，开场负责兑现期待，正片负责延续期待，三者必须对应
+
+**适用场景**：做知识 / 测评 / 科普视频、开头总忍不住先自我介绍的创作者。
+
+**怎么用它搞钱**：按"三问开场 + 画面先行"改已有视频的开头，做代剪辑 / 代运营增值服务，或做成开场诊断课。
+
+**来源**：[@MrShen_lab](https://x.com/MrShen_lab/status/2130478328692035799) · 2026-12-09 09:43（北京时间，Article 全文经 fxtwitter API 直读核验；浏览器报告所称"500 次折叠手机壳"例句与"新标题后半截未完整呈现"与原文不符，已按原文纠正，新标题为《这些才是值得担心的小行星》；浏览器报告时间与 API 时间戳差 14 小时，以时间戳为准）
+
+### @NextBullReady：Gemini 像留存顾问一样，给无真人出镜账号做全面体检（8 条提示词）
+
+**核心提炼**
+- 用 Gemini 免费给无真人出镜短视频账号做全面体检，8 条提示词覆盖：①账号体检系统——输入爆款账号、赛道、目标人群、近 10 条爆款标题、封面 / 第 1 帧 + 前 5 秒截图、播放与完播率表格、当前定位与困境，输出定位与受众画像表、视觉钩子类型与开头文案拆解、标题与封面策略、选题方向与脚本结构、3 个可落地的增长动作，要求用表格、针对数据给结论、文案可直接使用；②1.5 秒钩子重写——角色是留存文案，专帮播放量卡在 500 以下的无真人出镜创作者，用"证据 + 反转"重写开头，设计 5 个钩子方案，每个配 4 个字烧进画面的字幕、7 个字以内的口播开场；③选题验证——先验证选题再做视频，输出 10 个选题，每个配受众痛点、爆款概率、预期播放量、验证方法、执行难度，筛掉 1 分以下的并解释原因；④开场 + 留存结构——设计 60 秒脚本：先给反常识钩子，再解释反转，最后留一个悬念让观众必须看完，包含每 15 秒的留存点；⑤标题 + 封面生成器——基于内容生成 10 个高点击标题、5 个封面文案，每个配预期点击率、适用场景、风险提示，并解释爆款逻辑；⑥变现路径设计——基于赛道、粉丝画像、产品定价、转化目标、现有内容，输出 3 条变现路径，每条配预期收入、转化率、执行难度，标注最优路径；⑦30 天内容日历——基于赛道、目标、账号定位、内容方向，输出 30 天内容日历，每条配选题、标题、钩子、发布时间，并标注第 1 周的 3 个测试选题；⑧数据复盘系统——输入播放量、完播率、点赞、评论、转发、涨粉、转化数据，输出数据诊断报告、问题定位、优化建议、下周 3 个测试方向，要求针对数据给结论、不要泛泛而谈
+
+**适用场景**：无真人出镜短视频账号、播放卡在 500 以下、想系统体检留存的创作者。
+
+**怎么用它搞钱**：把 8 条提示词打包成"留存体检"服务按账号收费，或做成留存优化课。
+
+**来源**：[@NextBullReady](https://x.com/NextBullReady/status/2130540198174069210) · 2026-12-09 13:49（北京时间，主帖正文经 fxtwitter API 直读核验；8 条提示词在串内回复中，浏览器侧已读、未逐条 API 核验，第 ② 条末尾在读取时截断、未完整照录；"收费 1.8 万元的留存顾问"为作者说法，未核实；浏览器报告时间与 API 时间戳差 14 小时，以时间戳为准）
+
+### @BenZhuCapital：黄金 5 秒钩子，本质是把池子做大
+
+**核心提炼**
+- 总结 @dontbesilent 34 分钟视频（两年从零涨粉 100 万）：专业不是流量的天敌，问题是没有一个足够宽的开口，把更多人先拉进来
+- 做法：先用能覆盖更广人群的选题角度打开话匣子——所谓黄金 5 秒钩子，本质是把池子做大——再过渡承接到真正要讲的专业内容
+- 素材本身可以很枯燥，但能从多个角度去切、去链接不同的人，这是可以练的能力
+- 垂直和泛流量不是二选一：先用利他把人留住，再用选题和表达把口子打开，最后用独特的专业性 + 人设把观众留在你这里
+
+**适用场景**：做专业 / 垂直内容、开头总被嫌"太窄没人看"的创作者。
+
+**怎么用它搞钱**：按"宽口子进、专业留人"改垂直账号的开头，接垂直赛道代运营或选题顾问单。
+
+**来源**：[@BenZhuCapital](https://x.com/BenZhuCapital/status/2130703130497008112) · 2026-12-10 00:36（北京时间，正文经 fxtwitter API 直读核验，引用原帖 @dontbesilent 2026-12-09 21:16；浏览器报告时间与 API 时间戳差 14 小时，以时间戳为准）
+
+### @0x110119：小红书封面只改这 5 处（边界·标题 / 封面）
+
+**核心提炼**
+- 封面丑，没人点，只改 5 处：①评论区找真问题 ②爆款标题喂 AI 拆结构 ③封面只留一句大字 ④正文先给结果 ⑤第二天看点击和收藏
+- 原则：别换赛道，先换封面
+
+**适用场景**：小红书图文 / 视频封面点击率低的创作者（边界：小红书标题 / 封面向，非短视频钩子本身）。
+
+**怎么用它搞钱**：按 5 处改封面 + 标题接小红书代运营，或做成封面诊断服务。
+
+**来源**：[@0x110119](https://x.com/0x110119/status/2130860151674745218) · 2026-12-10 11:00（北京时间，正文经 fxtwitter API 直读核验；边界·小红书标题 / 封面；本帖自身仅 14 次查看；浏览器报告时间与 API 时间戳差 14 小时，以时间戳为准）
+
+### @maineou：用 NotebookLM + Gemini 逆向已火的 YouTube 频道（5 步）
+
+**核心提炼**
+- ①找对标：挑一个同领域、已经开通收益、播放很高的频道，把它播放最高的 10–15 条视频链接复制下来，全贴进一个新建的 NotebookLM 当"来源"
+- ②拆套路：让它分析这些视频的脚本结构、选题、开头钩子、节奏和语气，总结出这个频道到底凭什么火
+- ③死磕开头：只看每条视频开头 15–30 秒，让它把钩子分类、讲清每类为啥留得住人，再照这个路子给你写 10 个新开头
+- ④挖选题：看标题和主题，找反复出现、一直有播放的选题格式，让它给你 20 个新点子
+- ⑤出计划：让它排一份 30 天内容计划，或者按同样的结构、节奏、语气直接写一整篇脚本
+
+**适用场景**：想系统拆解对标频道、批量生产同款选题的 YouTube / 长视频创作者。
+
+**怎么用它搞钱**：把"对标频道逆向"做成代拆解服务按频道收费，或批量产选题包卖给创作者。
+
+**来源**：[@maineou](https://x.com/maineou/status/2131030767639695624) · 2026-12-10 22:18（北京时间，正文经 fxtwitter API 直读核验）；原帖 [@Jeffar_AI](https://x.com/Jeffar_AI/status/2130668047178539213) · 2026-12-09 22:17 英文线程，含 6 个方法与完整提示词（浏览器侧已读）；两帖为同一方法的中英文版本，合并计 1 条；浏览器报告第 ②/⑤ 步混入原帖线程细节，已按 maineou 原文纠正；浏览器报告时间与 API 时间戳差 14 小时，以时间戳为准
+
+### @huang9389：提高完播率的表达技巧——滑梯感表达
+
+**核心提炼**
+- 每句话都要承担让人想看下一句话的任务
+- 说完一句话，问自己：这句话说完了，别人为什么还想继续看下去呢？
+- 每一句话都保留一点信息缺口，由下一句话来填充
+- 好内容能引起观众好奇，让人情不自禁地看完，像坐滑梯一样
+
+**适用场景**：写口播 / 解说文案、完播率上不去的创作者。
+
+**怎么用它搞钱**：按"每句留缺口"改口播文案，做代写 / 代剪增值服务。
+
+**来源**：[@huang9389](https://x.com/huang9389/status/2131051144453460405) · 2026-12-10 23:39（北京时间，正文经 fxtwitter API 直读核验；作者仅 9 粉丝、本帖 8 次查看，方法本身完整可用；浏览器报告时间与 API 时间戳差 14 小时，以时间戳为准）
+
+### @Timojoy713：超简单爆款二创——开头五层拆解 + 节奏骨架（Article）
+
+**核心提炼**
+- 拆爆款别只盯画面：一条能爆的短视频是五层叠在一起的——①画面从哪来（实拍 / AI 生成 / 影视混剪 / 录屏 / 静态图推拉）②上面叠了什么（逐句字幕的颜色和位置、关键词花字、章节牌、贴纸、画中画）③声音和节奏（人声是真人还是配音、背景音乐什么风格、哪些转场卡在鼓点上）④哪些素材必须是真的（商品、软件界面用原图或录屏；同一个角色跨镜头固定同一张参考图）⑤开头怎么留人（前 3 秒用什么反差，隔几秒切一次景别）
+- 看开头：找到第一个让你想看下去的地方，常见四种——一上来就有矛盾、做一件反常的事、先给结果、直接提问；记下是哪一秒、哪个画面、哪句话；封面或标题先给了一个承诺，看开头接住没有；写一句判断："这里先给观众看了____，接下来他还想看____"，以后重写开头就按这两截准备素材
+- 节奏骨架（跑通后剥掉具体内容、只留骨架复用）：0–3 秒反常识画面，配一个敲击音效；3–15 秒痛点对比，双屏；15–45 秒三步实操，快切录屏；45–55 秒前后成果，再引导互动
+- 复盘看数据：把封面和成片一起丢给模型看，看开头有没有留住人、中间哪里容易走神、封面缩成小图还有没有人想点；评论区反复出现的追问单独记下来，下一条拆哪条爆款、换什么内容就从这些追问里挑；下一条只改一个地方再发
+
+**适用场景**：做二创 / 拆解爆款、想把爆款骨架复用到自己选题的创作者（本条只收开头与节奏部分，全文为二创全流程，另含 Grok Bot + ChatCut 工具链）。
+
+**怎么用它搞钱**：按五层拆解 + 节奏骨架接爆款拆解 / 二创代做单，或卖"爆款骨架复用"模板。
+
+**来源**：[@Timojoy713](https://x.com/Timojoy713/status/2131085362181415306) · 2026-12-11 01:55（北京时间，Article 全文经 fxtwitter API 直读核验；浏览器报告的"15–30 秒关键细节 / 30–45 秒使用效果 / 45–60 秒钩子回收"与"开头、互动、结尾三处断崖对应换开头 / 补梗 / 砍掉"及开头四种的举例在原文未见，已按原文纠正；浏览器报告时间与 API 时间戳差 14 小时，以时间戳为准）
+
+### @boredmoodguy：AI UGC 广告钩子率 18%→34% 实证
+
+**核心提炼**
+- @sulfursz 的 AI UGC 广告改了设置后，钩子率从 18% 升到 34%，几乎翻倍，已花 1.2 万美元投放
+- 结论："it's almost always the start frame and the delivery"（几乎总是首帧画面和呈现方式的问题）
+- 钩子率就是多少人熬过前 3 秒；表演僵硬、声音像照稿子念，正是让人划走的原因
+
+**适用场景**：投 AI UGC 广告、钩子率卡在 20% 上下的广告主 / 代投。
+
+**怎么用它搞钱**：先查首帧画面与呈现方式再改脚本，按钩子率优化接广告代投单。
+
+**来源**：[@boredmoodguy](https://x.com/boredmoodguy/status/2131139771179106382) · 2026-12-11 05:31（北京时间，正文经 fxtwitter API 直读核验；具体改了哪些设置在帖子文字中未展开、方法细节在附带的 18 秒视频内；"comment CANVAS"索取行为略；浏览器报告时间与 API 时间戳差 14 小时，以时间戳为准）
+
 ## 收录标准
 
 - 来源：X 博主实战分享（原帖 / 评论区 / 引用链）及 GitHub 高星项目
@@ -1373,6 +1508,9 @@
 发现好的标题 / 5 秒钩子 prompt / skill，欢迎提 Issue 或 PR（格式见 CONTRIBUTING.md）。
 
 ## 更新日志
+
+- 2026-12-11：早档搜集（优先队列第 9 天，第五轮）：X 新增 9 条实战帖（@FinanceYF5 平台前 0.1% 爆款钩子 30 条公式 12-07／@MrShen_lab 影视飓风×MrBeast 3 秒留人四招 Article 12-09／@NextBullReady Gemini 留存顾问 8 条提示词 12-09／@BenZhuCapital 黄金 5 秒钩子=把池子做大 12-10／@0x110119 小红书标题/封面 5 处 12-10／@maineou NotebookLM+Gemini 逆向爆款频道 5 步 12-10（原帖 @Jeffar_AI 同方法合并计 1 条）／@huang9389 滑梯感表达 12-10／@Timojoy713 爆款二创开头五层拆解+节奏骨架 Article 12-11／@boredmoodguy AI UGC 广告钩子率 18%→34% 实证 12-11；9 帖正文与时间戳均经 fxtwitter API 逐条直读核验，Timojoy713/MrShen_lab 两篇 Article 全文已读；浏览器报告时间全部与 API 时间戳差 14 小时，已按时间戳纠正为北京时间；浏览器报告多处偏差已按原文纠正（Timojoy713 节奏骨架与复盘映射、MrShen_lab 折叠屏例句与新标题、maineou 第 ②/⑤ 步混入原帖线程细节）；去重：@Jeffar_AI 原帖与 @maineou 整理为同一方法合并计 1 条；@NextBullReady 8 条提示词在串内回复中、浏览器侧已读未逐条 API 核验，第 ② 条末尾截断未完整照录；@FinanceYF5 30 条公式在帖内图片中、浏览器侧已读，"前 0.1%"与倍数为原帖所引说法未独立核实；@boredmoodguy 具体设置在视频内未展开；多组关键词×Latest＋作者时间线抽查，登录态正常、全程只读无互动、未遇真人验证；未查完如实注明：各关键词组主要翻首屏外 1–2 页，评论区与引用链中可能仍有漏网，浏览器任务覆盖至约 09:08）；GitHub 新增 1 个：Liamrjohnston/hook-master-skill 43★ MIT（9 个 skill 验钩子：6 位虚拟观众评审+四失败检查+6 种格式重写）；另刷新 6 个老条目 star（ai-video-generator-claude 498→529、viral-hooks-skill 152→171、tiktok-viral-hooks 54→68、content-skills 163→218、AI-influencer-boost 35→36，hookmeter-jev 23 未变）；MoneyPrinterTurboFast 32★ 按 11-15 先例判为流水线类目（钩子检测仅一模块），不进钩子库，记流水线信号；文档关键词 video hook prompt 0 结果；补充关键词 short video hooks / hook generator 无其他达标，共 98 个条目
+
 
 - 2026-10-11：首版，1 个项目，持续收录中
 - 2026-10-12：首轮早档搜集：X 新增 3 条实战帖（@joshfpocock 13 个 skills 含 26 钩子公式、@joshfpocock 11 个 skills 含 21 钩子公式、@alexolim_ 334+ 验证钩子模板；@Chel2336 漫剧 63 讲已收录于编剧库，此处去重）、GitHub 新增 4 个项目（rediumvex/viral-hooks-skill、shixinzhang/tiktok-viral-hooks、artemnovitckii/content-skills、ehui1226/hookmeter-jev）；全库 star 经 API 核验更新
